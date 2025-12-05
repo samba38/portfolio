@@ -20,26 +20,26 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Samba Raju",
+  title: "Hi all, I'm Samba",
   subTitle: emoji(
     "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/uc?export=download&id=1LdCxxbME0OkUWXvtOetJtzg0DmRskMgw", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  github: "https://github.com/samba38",
+  linkedin: "https://www.linkedin.com/in/samba-raju-puppala-a72374267/",
+  gmail: "shivaramchary12@gmail.com",
+  gitlab: "",
+  facebook: "",
+  medium: "",
+  stackoverflow: "",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
@@ -52,11 +52,11 @@ const skillsSection = {
   subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
   skills: [
     emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
+      "⚡ Build responsive full-stack web applications using MERN"
     ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
+    emoji("⚡ Create REST APIs with Node.js & Express"),
     emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
+      "⚡ Manage databases using MongoDB"
     )
   ],
 
@@ -64,58 +64,23 @@ const skillsSection = {
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
-    {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
-    },
-    {
-      skillName: "css3",
-      fontAwesomeClassname: "fab fa-css3-alt"
-    },
-    {
-      skillName: "sass",
-      fontAwesomeClassname: "fab fa-sass"
-    },
-    {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "reactjs",
-      fontAwesomeClassname: "fab fa-react"
-    },
-    {
-      skillName: "nodejs",
-      fontAwesomeClassname: "fab fa-node"
-    },
-    {
-      skillName: "swift",
-      fontAwesomeClassname: "fab fa-swift"
-    },
-    {
-      skillName: "npm",
-      fontAwesomeClassname: "fab fa-npm"
-    },
+    { skillName: "HTML5", fontAwesomeClassname: "fab fa-html5" },
+  { skillName: "CSS3", fontAwesomeClassname: "fab fa-css3-alt" },
+  { skillName: "JavaScript", fontAwesomeClassname: "fab fa-js" },
+  { skillName: "React", fontAwesomeClassname: "fab fa-react" },
+  { skillName: "Node.js", fontAwesomeClassname: "fab fa-node" },
+  { skillName: "MongoDB", fontAwesomeClassname: "fas fa-database" },
+  { skillName: "Git", fontAwesomeClassname: "fab fa-git" },
     {
       skillName: "sql-database",
       fontAwesomeClassname: "fas fa-database"
     },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
+    
     {
       skillName: "python",
       fontAwesomeClassname: "fab fa-python"
     },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
-    }
+    
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -126,24 +91,44 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
-      ]
-    },
-    {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
-    }
+    schoolName: "NxtWave CCBP 4.0 Academy",
+    logo: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764248661/mFIkzYPq6RfSy0if-b9eU2cfQbCC1aER3bxSxZr9Z1_H48qDgvpmjXQLHif-TI3zviRZmOsv_Q_s900-c-k-c0x00ffffff-no-rj_tfsvha.jpg",
+    subHeader: "Full Stack MERN Developer Program",
+    duration: "2024 - 2025",
+    desc: "Completed intensive training in full stack development with real-world projects.",
+    descBullets: [
+      "Built full-stack applications using React, Node.js, MongoDB",
+      "Completed 10+ hands-on assignments"
+    ]
+  },
+  {
+    schoolName: "RG Kedia College, Osmania University",
+    logo: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764250556/MSS-LOGO_dtgije.png", // Add Cloudinary logo if you want
+    subHeader: "Bachelor of Science (MSCS) — Maths, Statistics & Computer Science",
+    duration: "2020 - 2024",
+    desc: "Completed B.Sc (MSCS) with strong fundamentals in programming, mathematics, and statistics.",
+    descBullets: [
+      "Studied Computer Science, Data Structures, and Database Management",
+      "Participated in academic labs and mini projects"
+    ]
+  },
+  {
+    schoolName: "Narayana Junior College",
+    logo: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764250680/narayana-junior-college-ecil-hyderabad-junior-colleges-1kjuim2bmp_bc7r27.jpg", // Optional
+    subHeader: "Intermediate (MPC)",
+    duration: "2017 - 2019",
+    desc: "Completed Intermediate MPC with a strong foundation in Mathematics and Physical Sciences.",
+    descBullets: []
+  },
+  {
+    schoolName: "Vaishnavi olympiad school",
+    logo: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764251054/images_wpkosb.png", // Optional
+    subHeader: "SSC",
+    duration: "2016 - 2017",
+    desc: "Completed SSC with good academic performance.",
+    descBullets: []
+  }
+    
   ]
 };
 
@@ -158,7 +143,7 @@ const techStack = {
     },
     {
       Stack: "Backend",
-      progressPercentage: "70%"
+      progressPercentage: "80%"
     },
     {
       Stack: "Programming",
@@ -171,7 +156,7 @@ const techStack = {
 // Work experience section
 
 const workExperiences = {
-  display: true, //Set it to true to show workExperiences Section
+  display: false, //Set it to true to show workExperiences Section
   experience: [
     {
       role: "Software Engineer",
@@ -205,41 +190,67 @@ const workExperiences = {
 To know how to get github key look at readme.md */
 
 const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
+  showGithubProfile: "false", // Set true or false to show Contact profile using Github, defaults to true
   display: true // Set false to hide this section, defaults to true
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
-  title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  title: "Projects",
+  subtitle: "Here are some real-world projects I built during my Full Stack MERN training",
   projects: [
     {
-      image: require("./assets/images/saayaHealthLogo.webp"),
-      projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      image: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764253405/nxttrendsamba.ccbp.tech__ozbevm.png", // optional
+      projectName: "Nxt Trendz (E-Commerce Clone)",
+      projectDesc: "An Amazon/Flipkart style e-commerce platform with authentication, product listings, and JWT security.",
+      projectDescBullets: [
+    "Designed pages for Login, Products, and Product Details using React components and React Router.",
+    "Implemented secure user authentication using JWT tokens, protecting user sessions and routes.",
+    "Integrated REST API calls for fetching products, validating login, and managing data flow.",
+    "Developed a clean and responsive UI with CSS and Bootstrap.",
+    "Utilized local storage and protected routes for secure navigation."
+  ],
       footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://saayahealth.com/"
-        }
-        //  you can add extra buttons here.
+        { name: "Live Demo", url: "https://nxttrendsamba.ccbp.tech" },
+        { name: "GitHub", url: "https://github.com/samba38" }
       ]
     },
     {
-      image: require("./assets/images/nextuLogo.webp"),
-      projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "http://nextu.se/"
-        }
-      ]
-    }
+  image: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764261104/bookdata.ccbp.tech__m901zj.png", 
+  projectName: "Book Hub (Goodreads Clone)",
+  projectDesc: "A modern, interactive platform for book lovers to explore, rate, and organize their reading lists.",
+  projectDescBullets: [
+    "Developed using React Router for smooth navigation between book lists and details.",
+    "Integrated React Rating Stars, React Select, and fetch APIs to create a dynamic experience.",
+    "Designed UI with Figma and Bootstrap for a clean, modern user interface.",
+    "Implemented secure access and login using client-side authentication methods.",
+    "Fetched books and rating data from APIs to generate dynamic book content."
   ],
-  display: true // Set false to hide this section, defaults to true
+  footerLink: [
+    { name: "Live Demo", url: "https://bookdata.ccbp.tech" },
+    { name: "GitHub", url: "https://github.com/samba38" }
+  ]
+},
+    {
+      image: "https://res.cloudinary.com/dqpacvvei/image/upload/v1764253169/todolistdata.ccbp.tech__razms2.png", // optional logo
+      projectName: "Todos Application",
+      projectDesc: "A complete task management application with CRUD operations and local storage support.",
+      projectDescBullets: [
+    "Streamlined task management using HTML, CSS, and Bootstrap for a clean and intuitive interface.",
+    "Implemented full CRUD functionality using JavaScript with instant UI updates.",
+    "Used event listeners and DOM manipulation to create a seamless user experience.",
+    "Enabled secure and permanent task saving using localStorage.",
+    "Designed responsive layout ensuring usability across devices."
+  ],
+      footerLink: [
+        { name: "Live Demo", url: "https://todolistdata.ccbp.tech" },
+        { name: "GitHub", url: "https://github.com/samba38" }
+      ]
+    },
+    
+  ],
+  display: true
 };
 
 // Achievement Section
@@ -252,53 +263,13 @@ const achievementSection = {
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
-      subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
-      imageAlt: "Google Code-In Logo",
-      footerLink: [
-        {
-          name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
-        },
-        {
-          name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        },
-        {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
-        }
-      ]
-    },
-    {
-      title: "Google Assistant Action",
-      subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
-      imageAlt: "Google Assistant Action Logo",
-      footerLink: [
-        {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
-        }
-      ]
-    },
-
-    {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
-      imageAlt: "PWA Logo",
-      footerLink: [
-        {name: "Certification", url: ""},
-        {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
-        }
-      ]
-    }
+    title: "Full Stack MERN Certification",
+    subtitle: "Completed MERN Full Stack Program at NxtWave",
+    image: 'https://res.cloudinary.com/dqpacvvei/image/upload/v1764833976/Screenshot_2025-12-04_130901_q2ujyr.png',
+    footerLink: [
+      { name: "Certificate", url: "https://certificates.ccbp.in/intensive/irc?id=666RMDFYCV" }
+    ]
+  }
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -324,7 +295,7 @@ const blogSection = {
         "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Talks Sections
@@ -343,7 +314,7 @@ const talkSection = {
       event_url: "https://www.facebook.com/events/2339906106275053/"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Podcast Section
@@ -356,7 +327,7 @@ const podcastSection = {
   podcast: [
     "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: false // Set false to hide this section, defaults to true
 };
 
 // Resume Section
@@ -372,15 +343,15 @@ const contactInfo = {
   title: emoji("Contact Me ☎️"),
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+  number: "8328436419",
+  email_address: "shivaramchary12@gmail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
   userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
 const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer

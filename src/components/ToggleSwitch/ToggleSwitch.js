@@ -19,9 +19,11 @@ const ToggleSwitch = () => {
         }}
       />
       <span className="slider round">
-        <span className="emoji">{isChecked ? emoji("🌜") : emoji("☀️")}</span>
+        {/* Reverse icons */}
+        <span className="emoji">{isChecked ? emoji("☀️") : emoji("🌜")}</span>
       </span>
     </label>
   );
 };
+
 export default ToggleSwitch;

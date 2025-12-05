@@ -1,7 +1,7 @@
-import React, {useContext} from "react";
+import React, { useContext } from "react";
 import "./StartupProjects.scss";
-import {bigProjects} from "../../portfolio";
-import {Fade} from "react-reveal";
+import { bigProjects } from "../../portfolio";
+import { Fade } from "react-reveal";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function StartupProject() {
@@ -13,15 +13,18 @@ export default function StartupProject() {
     win.focus();
   }
 
-  const {isDark} = useContext(StyleContext);
+  const { isDark } = useContext(StyleContext);
+
   if (!bigProjects.display) {
     return null;
   }
+
   return (
     <Fade bottom duration={1000} distance="20px">
       <div className="main" id="projects">
         <div>
           <h1 className="skills-heading">{bigProjects.title}</h1>
+
           <p
             className={
               isDark
@@ -43,21 +46,32 @@ export default function StartupProject() {
                       : "project-card project-card-light"
                   }
                 >
+                  {/* PROJECT IMAGE */}
                   {project.image ? (
                     <div className="project-image">
                       <img
                         src={project.image}
                         alt={project.projectName}
-                        className="card-image"
-                      ></img>
+                        style={{
+                          width: "50%",        // FULL container width
+                          maxWidth: "600px",
+                          height: "auto",
+                          borderRadius: "10px",
+                          objectFit: "contain",
+                          marginBottom: "20px"
+                        }}
+                      />
                     </div>
                   ) : null}
+
+                  {/* PROJECT DETAILS */}
                   <div className="project-detail">
                     <h5
                       className={isDark ? "dark-mode card-title" : "card-title"}
                     >
                       {project.projectName}
                     </h5>
+
                     <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
@@ -65,6 +79,18 @@ export default function StartupProject() {
                     >
                       {project.projectDesc}
                     </p>
+
+                    {/* BULLET POINTS */}
+                    {project.projectDescBullets &&
+                    project.projectDescBullets.length > 0 ? (
+                      <ul className="project-bullets">
+                        {project.projectDescBullets.map((point, index) => (
+                          <li key={index}>{point}</li>
+                        ))}
+                      </ul>
+                    ) : null}
+
+                    {/* FOOTER LINKS */}
                     {project.footerLink ? (
                       <div className="project-card-footer">
                         {project.footerLink.map((link, i) => {
@@ -72,7 +98,9 @@ export default function StartupProject() {
                             <span
                               key={i}
                               className={
-                                isDark ? "dark-mode project-tag" : "project-tag"
+                                isDark
+                                  ? "dark-mode project-tag"
+                                  : "project-tag"
                               }
                               onClick={() => openUrlInNewTab(link.url)}
                             >
